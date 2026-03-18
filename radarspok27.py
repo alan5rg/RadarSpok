@@ -530,7 +530,7 @@ class RadarScreen(QWidget):
         painter.setFont(fuente_version)
         
         # El texto que definiste
-        texto_ver = f"Ei2 RadarSpoke {appversion}"
+        texto_ver = f"Ei2 RadarSpok {appversion}"
         '''
         # Calculamos la posición para que no se pegue al borde del círculo
         # Ajustamos x restando el ancho del texto y un margen
